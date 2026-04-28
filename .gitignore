@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Modelos y Pesos de IA (Se descargan solos, no subirlos)
+*.pt
+*.onnx
+
+# Videos y Demos (¡No subir videos pesados a GitHub!)
+clips_entrada/
+clips_preprocesados/
+*.mp4
+*.avi
+*.mov
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db

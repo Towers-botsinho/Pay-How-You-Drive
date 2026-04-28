@@ -1,0 +1,16 @@
+Habito_Detectado,Condicion_Trigger,Aumento_Probabilidad_Choque_Pct,Puntos_Penalizacion_Score,Impacto_Simulado_Prima_Mensual_USD
+Uso del celular mientras conduce,Mirada fuera del camino + objeto tipo celular en mano > 2 seg,+6.5%,15,12.00
+Mirada distraída prolongada,Desviación de la mirada del frente > 3 seg,+5.2%,12,9.50
+Manos fuera del volante,Ambas manos fuera del volante > 2 seg,+4.0%,10,7.50
+No uso de cinturón de seguridad,Ausencia visible de cinturón durante > 10 seg,+7.8%,18,14.00
+Somnolencia del conductor,Cabeceo o cierre de ojos > 1.5 seg,+8.5%,20,16.00
+Distancia peligrosa al vehículo frontal (tailgating),Distancia < 1.5 segundos de tiempo de reacción por > 5 seg,+6.0%,14,11.00
+Frenado brusco,Desaceleración repentina detectada + cambio de postura abrupto,+3.5%,8,6.00
+Exceso de velocidad en zona urbana,Velocidad estimada > límite +10% por > 5 seg,+5.8%,13,10.50
+Cruce de semáforo en rojo,Detección de semáforo rojo + cruce de línea,+9.5%,22,18.00
+Invasión de carril,Desplazamiento sin direccional detectada + cruce de línea,+4.8%,11,8.50
+No respetar paso peatonal,Peatón detectado + vehículo no reduce velocidad,+7.0%,16,13.00
+Uso del celular en semáforo,Detección de celular + cabeza hacia abajo en alto total,+2.5%,6,4.00
+Conducción agresiva (zig-zag),Cambio de carril > 2 veces en < 10 seg,+6.8%,15,12.50
+Proximidad riesgosa con motocicletas,Distancia lateral < 1 m con moto detectada,+5.5%,13,10.00
+Distracción por interacción con pasajero,Giro de cabeza lateral > 2 seg + conversación,+3.8%,9,6.80
