@@ -6,9 +6,19 @@ venv/
 env/
 .env
 
-# Modelos y Pesos de IA (Se descargan solos, no subirlos)
+# Entrenamientos y Datasets Masivos (IGNORAR)
+dataset_entrenamiento_ojos/
+runs/
+
+# Modelos base de YOLO (Se descargan solos cuando el equipo corre el codigo)
+yolov8n.pt
+yolov8n-pose.pt
+yolov8n-cls.pt
+
+# Ignorar todos los demás pesos
 *.pt
-*.onnx
+# EXCEPCIÓN CRÍTICA: Sí queremos subir el modelo entrenado de ojos para el equipo
+!yolov8_entrenado_ojos.pt
 
 # Videos y Demos (¡No subir videos pesados a GitHub!)
 clips_entrada/
